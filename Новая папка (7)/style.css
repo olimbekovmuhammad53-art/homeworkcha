@@ -1,0 +1,67 @@
+
+.first_title{
+   margin: auto;
+    background-color: aqua;
+    border: 2px solid red;
+    border-radius:  15px;
+    color: blue;
+    text-align: center;
+}
+.item{
+    color: brown;
+    font-weight: bold;
+}
+.item{
+    background-color: yellow;
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(27, 134, 6);
+}
+
+.facts {
+    text-align: center;
+    background-color: yellow;
+    font-size: 24px;
+    font-weight: bold;
+    color: green;
+}
+
+.image_site {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+iframe {
+    display: flex;
+    justify-content: center;
+}
+
+.textcha {
+    color: green;
+}
+
+textarea {
+    width: 80%;
+}
+
+.jonka {
+        align-items: center;
+    gap: 8px;
+}
+
+.chikd {
+    display: flex;
+}
+
+button {
+    width: 220px;
+    height: 40px;
+    background-color: rgb(121, 121, 230);
+    color: white;
+}
